@@ -200,3 +200,11 @@ erdos:1213:lean_verified:2026-11-28
 erdos:1214:lean_verified:2026-11-28
 erdos:1217:lean_verified:2026-11-28
 erdos:1220:lean_verified:2026-09-12
+arxiv:2611.40231v1
+arxiv:2611.40306v1
+arxiv:2611.40571v1
+arxiv:2611.40218v1
+arxiv:2611.40707v1
+arxiv:2611.41292v1
+arxiv:2611.41809v1
+arxiv:2611.41820v1
