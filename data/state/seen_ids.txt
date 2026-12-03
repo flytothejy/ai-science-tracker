@@ -217,3 +217,9 @@ arxiv:2612.01275v1
 arxiv:2612.02283v1
 arxiv:2612.02304v1
 arxiv:2612.02353v1
+arxiv:2612.04183v1
+arxiv:2612.04205v1
+arxiv:2612.02965v1
+arxiv:2612.03490v1
+tao_blog:https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/
+tao_blog:https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/
