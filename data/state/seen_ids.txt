@@ -223,3 +223,12 @@ arxiv:2612.02965v1
 arxiv:2612.03490v1
 tao_blog:https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/
 tao_blog:https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/
+tao_blog:https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
+erdos:111:lean_verified:2026-12-04
+erdos:118:lean_verified:2026-12-04
+erdos:173:lean_verified:2026-12-04
+erdos:252:lean_verified:2026-12-04
+erdos:408:lean_verified:2026-12-04
+erdos:446:lean_verified:2026-11-30
+erdos:643:lean_verified:2026-12-04
+erdos:881:lean_verified:2026-12-04
