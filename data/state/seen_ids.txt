@@ -241,3 +241,14 @@ arxiv:2612.13509v1
 arxiv:2612.13175v1
 arxiv:2612.13267v1
 arxiv:2612.13303v1
+arxiv:2612.14832v1
+arxiv:2612.15340v1
+arxiv:2612.14168v1
+arxiv:2612.14258v1
+arxiv:2612.14408v1
+arxiv:2612.15466v1
+erdos:210:lean_verified:2026-12-09
+erdos:289:lean_verified:2026-12-06
+erdos:524:lean_verified:2026-12-09
+erdos:655:lean_verified:2026-12-06
+erdos:995:lean_verified:2026-12-09
