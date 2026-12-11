@@ -252,3 +252,6 @@ erdos:289:lean_verified:2026-12-06
 erdos:524:lean_verified:2026-12-09
 erdos:655:lean_verified:2026-12-06
 erdos:995:lean_verified:2026-12-09
+arxiv:2612.16929v1
+arxiv:2612.17067v1
+arxiv:2612.16713v1
