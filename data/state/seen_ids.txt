@@ -268,3 +268,6 @@ erdos:740:lean_verified:2026-12-10
 erdos:1097:lean_verified:2026-12-10
 erdos:1118:lean_verified:2026-12-10
 erdos:1132:lean_verified:2026-12-10
+arxiv:2612.22233v1
+arxiv:2612.22837v1
+arxiv:2612.22791v1
