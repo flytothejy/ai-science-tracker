@@ -1,0 +1,114 @@
+{
+  "run_id": "2026-12-15_2026-12-16_daily",
+  "since": "2026-12-15",
+  "until": "2026-12-16",
+  "ran_at": "2026-12-16T09:24:45+00:00",
+  "environment": "github-actions",
+  "candidates_total": 0,
+  "tiers": {
+    "S": 0,
+    "A": 0,
+    "B": 0
+  },
+  "sources": [
+    {
+      "source": "arxiv",
+      "ok": false,
+      "requests": 10,
+      "status_counts": {
+        "429": 10
+      },
+      "retries": 8,
+      "failures": [
+        "HTTP 429 https://export.arxiv.org/api/query?search_query=%28%28cat%3Amath.CO+OR+cat%3Amath.NT+OR+cat%3Amath.MG+OR+cat%3Amath.PR+OR+cat%3Amath.LO+OR+cat%3Amath.GM+OR+cat%",
+        "HTTP 429 https://export.arxiv.org/api/query?search_query=%28%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL%29+AND+%28abs%3AErdos+OR+abs%3A%22open+problem%22+OR+abs%3Aconje"
+      ],
+      "items_seen": 0,
+      "candidates": 0,
+      "notes": [],
+      "seconds": 287.4
+    },
+    {
+      "source": "openai_news",
+      "ok": true,
+      "requests": 1,
+      "status_counts": {
+        "200": 1
+      },
+      "retries": 0,
+      "failures": [],
+      "items_seen": 1468,
+      "candidates": 0,
+      "notes": [
+        "oldest item reached: 2015-12-11"
+      ],
+      "seconds": 0.2
+    },
+    {
+      "source": "deepmind_blog",
+      "ok": false,
+      "requests": 1,
+      "status_counts": {
+        "200": 1
+      },
+      "retries": 0,
+      "failures": [
+        "parse error https://deepmind.google/blog/rss.xml: not well-formed (invalid token): line 1, column 0"
+      ],
+      "items_seen": 0,
+      "candidates": 0,
+      "notes": [
+        "oldest item reached: none",
+        "BACKFILL GAP: feed does not reach back to 2026-12-15"
+      ],
+      "seconds": 0.2
+    },
+    {
+      "source": "quanta",
+      "ok": true,
+      "requests": 1,
+      "status_counts": {
+        "200": 1
+      },
+      "retries": 0,
+      "failures": [],
+      "items_seen": 5,
+      "candidates": 0,
+      "notes": [
+        "oldest item reached: 2026-12-04"
+      ],
+      "seconds": 0.2
+    },
+    {
+      "source": "tao_blog",
+      "ok": true,
+      "requests": 2,
+      "status_counts": {
+        "200": 1,
+        "404": 1
+      },
+      "retries": 0,
+      "failures": [],
+      "items_seen": 6,
+      "candidates": 0,
+      "notes": [
+        "oldest item reached: 2026-12-02"
+      ],
+      "seconds": 0.4
+    },
+    {
+      "source": "erdos_db",
+      "ok": true,
+      "requests": 1,
+      "status_counts": {
+        "200": 1
+      },
+      "retries": 0,
+      "failures": [],
+      "items_seen": 1221,
+      "candidates": 0,
+      "notes": [],
+      "seconds": 1.4
+    }
+  ]
+}
