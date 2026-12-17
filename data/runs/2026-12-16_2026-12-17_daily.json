@@ -2,13 +2,13 @@
   "run_id": "2026-12-16_2026-12-17_daily",
   "since": "2026-12-16",
   "until": "2026-12-17",
-  "ran_at": "2026-12-17T01:36:17+00:00",
+  "ran_at": "2026-12-17T23:52:15+00:00",
   "environment": "github-actions",
-  "candidates_total": 0,
+  "candidates_total": 17,
   "tiers": {
-    "S": 0,
-    "A": 0,
-    "B": 0
+    "S": 12,
+    "A": 2,
+    "B": 3
   },
   "sources": [
     {
@@ -20,13 +20,13 @@
       },
       "retries": 0,
       "failures": [],
-      "items_seen": 0,
-      "candidates": 0,
+      "items_seen": 15,
+      "candidates": 5,
       "notes": [
-        "math_x_ai: totalResults=0",
-        "ai_x_openproblems: totalResults=0"
+        "math_x_ai: totalResults=6",
+        "ai_x_openproblems: totalResults=9"
       ],
-      "seconds": 7.6
+      "seconds": 7.7
     },
     {
       "source": "openai_news",
@@ -37,7 +37,7 @@
       },
       "retries": 0,
       "failures": [],
-      "items_seen": 1470,
+      "items_seen": 1472,
       "candidates": 0,
       "notes": [
         "oldest item reached: 2015-12-11"
@@ -46,22 +46,19 @@
     },
     {
       "source": "deepmind_blog",
-      "ok": false,
+      "ok": true,
       "requests": 1,
       "status_counts": {
         "200": 1
       },
       "retries": 0,
-      "failures": [
-        "parse error https://deepmind.google/blog/rss.xml: not well-formed (invalid token): line 1, column 0"
-      ],
-      "items_seen": 0,
+      "failures": [],
+      "items_seen": 100,
       "candidates": 0,
       "notes": [
-        "oldest item reached: none",
-        "BACKFILL GAP: feed does not reach back to 2026-12-16"
+        "oldest item reached: 2026-03-17"
       ],
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "source": "quanta",
@@ -89,7 +86,7 @@
       },
       "retries": 0,
       "failures": [],
-      "items_seen": 7,
+      "items_seen": 6,
       "candidates": 0,
       "notes": [
         "oldest item reached: 2026-12-02"
@@ -106,7 +103,7 @@
       "retries": 0,
       "failures": [],
       "items_seen": 1221,
-      "candidates": 0,
+      "candidates": 12,
       "notes": [],
       "seconds": 1.1
     }
