@@ -288,3 +288,8 @@ erdos:1069:lean_verified:2026-12-13
 erdos:1079:lean_verified:2026-12-13
 erdos:1133:lean_verified:2026-12-13
 erdos:1173:lean_verified:2026-12-13
+arxiv:2612.27844v1
+arxiv:2612.29378v1
+arxiv:2612.27732v1
+arxiv:2612.28558v1
+arxiv:2612.29325v1
