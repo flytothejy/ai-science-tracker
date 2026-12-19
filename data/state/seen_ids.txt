@@ -293,3 +293,14 @@ arxiv:2612.29378v1
 arxiv:2612.27732v1
 arxiv:2612.28558v1
 arxiv:2612.29325v1
+erdos:60:lean_verified:2026-12-09
+erdos:212:became_solved:2026-12-15
+erdos:398:lean_verified:2026-12-15
+erdos:588:lean_verified:2026-12-15
+erdos:652:lean_verified:2026-12-18
+erdos:911:lean_verified:2026-12-18
+erdos:943:lean_verified:2026-12-18
+erdos:944:lean_verified:2026-12-18
+erdos:1062:lean_verified:2026-12-18
+erdos:1064:lean_verified:2026-12-18
+erdos:1201:lean_verified:2026-12-18
