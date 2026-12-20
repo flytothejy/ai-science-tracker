@@ -304,3 +304,9 @@ erdos:944:lean_verified:2026-12-18
 erdos:1062:lean_verified:2026-12-18
 erdos:1064:lean_verified:2026-12-18
 erdos:1201:lean_verified:2026-12-18
+tao_blog:https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
+erdos:76:lean_verified:2026-12-16
+erdos:509:lean_verified:2026-12-17
+erdos:989:lean_verified:2026-12-18
+erdos:1111:lean_verified:2026-12-16
+erdos:1144:lean_verified:2026-12-19

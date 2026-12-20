@@ -1,0 +1,111 @@
+{
+  "run_id": "2026-12-19_2026-12-20_daily",
+  "since": "2026-12-19",
+  "until": "2026-12-20",
+  "ran_at": "2026-12-20T23:49:51+00:00",
+  "environment": "github-actions",
+  "candidates_total": 6,
+  "tiers": {
+    "S": 5,
+    "A": 0,
+    "B": 1
+  },
+  "sources": [
+    {
+      "source": "arxiv",
+      "ok": true,
+      "requests": 2,
+      "status_counts": {
+        "200": 2
+      },
+      "retries": 0,
+      "failures": [],
+      "items_seen": 0,
+      "candidates": 0,
+      "notes": [
+        "math_x_ai: totalResults=0",
+        "ai_x_openproblems: totalResults=0"
+      ],
+      "seconds": 7.4
+    },
+    {
+      "source": "openai_news",
+      "ok": true,
+      "requests": 1,
+      "status_counts": {
+        "200": 1
+      },
+      "retries": 0,
+      "failures": [],
+      "items_seen": 1479,
+      "candidates": 0,
+      "notes": [
+        "oldest item reached: 2015-12-11"
+      ],
+      "seconds": 0.1
+    },
+    {
+      "source": "deepmind_blog",
+      "ok": true,
+      "requests": 1,
+      "status_counts": {
+        "200": 1
+      },
+      "retries": 0,
+      "failures": [],
+      "items_seen": 100,
+      "candidates": 0,
+      "notes": [
+        "oldest item reached: 2026-03-25"
+      ],
+      "seconds": 0.1
+    },
+    {
+      "source": "quanta",
+      "ok": true,
+      "requests": 1,
+      "status_counts": {
+        "200": 1
+      },
+      "retries": 0,
+      "failures": [],
+      "items_seen": 5,
+      "candidates": 0,
+      "notes": [
+        "oldest item reached: 2026-12-09"
+      ],
+      "seconds": 0.1
+    },
+    {
+      "source": "tao_blog",
+      "ok": true,
+      "requests": 2,
+      "status_counts": {
+        "200": 1,
+        "404": 1
+      },
+      "retries": 0,
+      "failures": [],
+      "items_seen": 8,
+      "candidates": 1,
+      "notes": [
+        "oldest item reached: 2026-12-02"
+      ],
+      "seconds": 0.4
+    },
+    {
+      "source": "erdos_db",
+      "ok": true,
+      "requests": 1,
+      "status_counts": {
+        "200": 1
+      },
+      "retries": 0,
+      "failures": [],
+      "items_seen": 1221,
+      "candidates": 5,
+      "notes": [],
+      "seconds": 1.1
+    }
+  ]
+}
