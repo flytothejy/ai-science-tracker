@@ -310,3 +310,7 @@ erdos:509:lean_verified:2026-12-17
 erdos:989:lean_verified:2026-12-18
 erdos:1111:lean_verified:2026-12-16
 erdos:1144:lean_verified:2026-12-19
+erdos:320:lean_verified:2026-12-20
+erdos:916:lean_verified:2026-12-20
+erdos:1012:lean_verified:2026-12-20
+erdos:1198:lean_verified:2026-12-20
